@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Haven</title>
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #3e2723;
+    position: sticky;
+    top: 0;
+}
+
+.navbar .logo {
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #ffcc80;
+    color: #3e2723;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.hero button:hover {
+    background: #ffe0b2;
+}
+
+/* Sections */
+section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Menu */
+.menu-items {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.menu-item {
+    background: #f5f5f5;
+    padding: 25px;
+    border-radius: 12px;
+    width: 260px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+}
+
+/* Testimonials */
+.testimonial-box {
+    background: #f5f5f5;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* Contact */
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 30px auto;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.contact button {
+    padding: 12px;
+    border: none;
+    background: #3e2723;
+    color: white;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #5d4037;
+}
+
+/* Footer */
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">Coffee Haven</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+    <h2>Freshly Brewed Coffee Everyday</h2>
+    <p>Experience the rich aroma and taste of premium coffee.</p>
+    <button>Order Now</button>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We serve high-quality coffee made from carefully selected beans. Our cozy shop is the perfect place to relax and enjoy your favorite drink.</p>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+        <div class="menu-item">
+            <h3>Espresso</h3>
+            <p>Strong and bold classic espresso.</p>
+        </div>
+        <div class="menu-item">
+            <h3>Cappuccino</h3>
+            <p>Smooth blend of espresso and steamed milk.</p>
+        </div>
+        <div class="menu-item">
+            <h3>Latte</h3>
+            <p>Creamy milk coffee with rich flavor.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Testimonials</h2>
+    <div class="testimonial-box">
+        <p>"Best coffee in town! The atmosphere is amazing."</p>
+        <strong>- Sarah</strong>
+    </div>
+    <div class="testimonial-box">
+        <p>"I love their cappuccino. Highly recommended!"</p>
+        <strong>- Daniel</strong>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Coffee Haven. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
